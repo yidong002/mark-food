@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+.env.local
+.env.*.local
+uploads/
+.taro-cache/
+.DS_Store
+*.swp
+*.swo

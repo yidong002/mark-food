@@ -1,0 +1,69 @@
+// 全局样式
+page {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 28px;
+  color: #333;
+  background-color: #f8f8f8;
+  --primary-color: #FF6B6B;
+  --primary-light: #FF8E8E;
+  --orange: #FFA726;
+  --blue: #42A5F5;
+  --gray: #9E9E9E;
+  --bg-color: #f8f8f8;
+  --card-bg: #ffffff;
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --text-light: #999999;
+  --border-color: #f0f0f0;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --radius: 16px;
+}
+
+view, text, image, button, input, scroll-view {
+  box-sizing: border-box;
+}
+
+// 通用工具类
+.flex-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// 按钮样式
+.btn-primary {
+  background: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 48px;
+  padding: 20px 40px;
+  font-size: 30px;
+  text-align: center;
+}
+
+.btn-primary:active {
+  opacity: 0.8;
+}

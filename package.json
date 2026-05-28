@@ -1,0 +1,39 @@
+{
+  "name": "mark-food",
+  "version": "1.0.0",
+  "private": true,
+  "description": "\u7f8e\u98df\u6807\u8bb0 - \u57fa\u4e8e\u4f4d\u7f6e\u7684\u7f8e\u98df\u6807\u8bb0\u4e0e\u53d1\u73b0\u5e94\u7528 (Monorepo)",
+  "scripts": {
+    "preinstall": "npx only-allow pnpm",
+    "dev": "concurrently -n backend,front -c blue,green \"pnpm --filter mark-food-backend dev\" \"pnpm --filter mark-food-front dev\"",
+    "dev:backend": "pnpm --filter mark-food-backend dev",
+    "dev:front": "pnpm --filter mark-food-front dev",
+    "build": "pnpm --filter mark-food-backend build && pnpm --filter mark-food-front build:h5",
+    "build:backend": "pnpm --filter mark-food-backend build",
+    "build:front": "pnpm --filter mark-food-front build:h5",
+    "lint": "pnpm --filter mark-food-backend lint && pnpm --filter mark-food-front lint",
+    "clean": "pnpm -r exec rm -rf dist node_modules coverage",
+    "setup": "pnpm install && pnpm --filter mark-food-backend seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "engines": {
+    "node": ">=18",
+    "pnpm": ">=10"
+  },
+  "packageManager": "pnpm@10.28.0+sha512.05df71d1421f21399e053fde567cea34d446fa02c76571441bfc1c7956e98e363088982d940465fd34480d4d90a0668bc12362f8aa88000a64e83d0b0e47be48",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@nestjs/core",
+      "@parcel/watcher",
+      "@swc/core",
+      "@tarojs/binding",
+      "@tarojs/cli",
+      "core-js",
+      "core-js-pure",
+      "esbuild",
+      "unrs-resolver"
+    ]
+  }
+}
